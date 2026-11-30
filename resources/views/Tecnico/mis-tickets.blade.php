@@ -28,17 +28,18 @@
         
         <!-- Sidebar del Técnico -->
         <aside class="w-full lg:w-64 bg-[#FF8114] rounded-3xl shadow-xl p-6 flex flex-col justify-between shrink-0 text-white">
-            <div>
-                <div class="flex flex-col items-center gap-2 mb-6 border-b border-white/20 pb-5">
-                    <img src="/img/logo Iutoms.jpg" alt="Logo UPTECMS" class="h-20 w-auto object-contain drop-shadow-sm">
-                    <div class="text-center mt-1">
-                        <h2 class="text-sm font-black tracking-wide uppercase">UPTECMS</h2>
-                        <span class="bg-blue-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase shadow-sm">Técnico</span>
-                    </div>
+            <div class="sidebar-top flex flex-col items-center text-center w-full">
+                <!-- Logo Centrado -->
+                <div class="logo-container mx-auto" style="background: white; padding: 12px; border-radius: 16px; width: 85px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 12px; display: flex; justify-content: center; align-items: center;">
+                    <img src="{{ asset('img/logo.png') }}" alt="UPTECMS" style="width: 100%; height: auto; display: block;">
+                </div>
+                <div class="brand-name font-extrabold text-white text-base tracking-wide text-center">UPTECMS</div>
+                <div class="role-badge bg-[#002142] text-white text-[10px] font-extrabold px-3 py-1 rounded-xl uppercase mt-1 mb-6 text-center inline-block">
+                    TÉCNICO
                 </div>
 
-                <nav class="space-y-1.5">
-                    <span class="text-[10px] font-bold text-white/70 uppercase tracking-wider block px-3 mb-2">Menú Técnico</span>
+                <div class="w-full text-left text-[10px] font-extrabold uppercase tracking-wider text-white/80 mb-3">MENÚ TÉCNICO</div>
+                <nav class="w-full flex flex-col gap-2">
                     <a href="{{ route('tecnico.dashboard') }}" class="flex items-center gap-3 text-white hover:bg-white/15 px-4 py-3 rounded-xl font-semibold transition-all">
                         <i class="fa-solid fa-house"></i> Home
                     </a>
@@ -50,7 +51,6 @@
                     </a>
                 </nav>
             </div>
-
             <div class="flex items-center gap-3 border-t border-white/20 pt-4 mt-6 lg:mt-0">
                 <div class="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center font-bold shadow-sm">RA</div>
                 <div class="overflow-hidden">

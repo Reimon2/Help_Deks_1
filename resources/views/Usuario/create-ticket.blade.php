@@ -102,9 +102,6 @@
                             <select name="categoria" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold text-slate-800 focus:outline-hidden focus:border-blue-500">
                                 <option value="Hardware">Hardware</option>
                                 <option value="Software">Software</option>
-                                <option value="Redes">Redes / Internet</option>
-                                <option value="Impresoras">Impresoras</option>
-                                <option value="Otro">Otro</option>
                             </select>
                         </div>
 

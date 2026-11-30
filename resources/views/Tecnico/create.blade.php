@@ -116,9 +116,6 @@
                                 <option value="" disabled selected>Selecciona una categoría</option>
                                 <option value="Hardware">Hardware</option>
                                 <option value="Software">Software</option>
-                                <option value="Redes / Internet">Redes / Internet</option>
-                                <option value="Mantenimiento">Mantenimiento</option>
-                                <option value="Otro">Otro</option>
                             </select>
                         </div>
                     </div>
